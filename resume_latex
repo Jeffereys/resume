@@ -40,7 +40,10 @@ Computer Engineer with 4+ years of software engineering experience developing Py
 \begin{itemize}
   \item Developed Python automation tooling and REST API integrations for MaterialCenter (MC), LM's materials data management platform, using the internal elmmcpy (EL) library.
   \item Tested and deployed the elmmcpy (EL) library to lower engineering discrepancies through automated, standardized validation of material data across MC workflows.
-  \item Built a FastMCP-based MCP server with three-tier intent routing (exact match, fuzzy matching via rapidfuzz, LLM fallback) for an AI chatbot.
+  \item Designed and built a FastMCP server wrapping internal elmmcpy REST integrations to expose MaterialCenter metrics as callable AI tools, with three-tier intent routing (exact match, fuzzy matching via rapidfuzz, LLM fallback); submitted to Lockheed Martin's Spark Tank Wave 3 AI initiative.
+  \item Built and deployed a credential management solution for Nexus, PyPI, GitLab, and EFOSS token authentication across CI/CD pipelines and local development environments.
+  \item Designed a data provenance and schema governance framework for MaterialCenter supplier data, including automated schema introspection tooling.
+  \item Refactored a 580-line procedural LIMS-to-MaterialCenter ETL script into a modular, object-oriented Python system with structured logging and configuration management.
   \item Managed SSL/TLS certificate configuration and corporate proxy environments; administered internal GitLab repositories for version control and release management.
   \item Lowered time spent by engineering on part requirements through process automation.
   \item Collaborated with materials engineers, lab technicians, and IT infrastructure teams to define requirements and deliver production automation systems.
@@ -56,11 +59,12 @@ Relevant Coursework: Electronics I \& II, Semiconductor Devices, Signals \& Syst
 % ---------- SKILLS ----------
 \section*{Skills}
 \begin{tabularx}{\linewidth}{@{}l X@{}}
-\textbf{Programming} & Python, C, SQL, XML, VBA, AI, JSON, Bash, PowerShell, YAML, HTML \\[0pt]
+\textbf{Programming} & Python, C, C++, SQL, XML, VBA, AI, JSON, Bash, PowerShell, YAML, HTML \\[0pt]
 \textbf{Embedded \& Systems} & Linux, Git, GitLab, CI/CD, Docker, LIMS \\[0pt]
 \textbf{Software Development} & REST APIs, Object-Oriented Programming, Software Testing, Agile Development \\[0pt]
 \textbf{Electrical \& Hardware} & Circuit analysis, VHDL/Verilog, FPGA design (Quartus/Vivado), embedded C (ARM Cortex-M4), signal measurement (NI myDAQ), oscilloscope/DMM use \\[0pt]
 \textbf{Data \& APIs} & REST APIs, pyodbc/ODBC, Pandas, NumPy, Selenium \\[0pt]
+\textbf{AI \& Automation} & FastMCP, MCP servers, JSON-RPC 2.0, LLM tool integration, credential/secrets management \\[0pt]
 \textbf{Concepts} & Process Automation, Data Pipeline Architecture, AI/MCP Systems, Agile \\
 \end{tabularx}
 % ---------- HARDWARE & ELECTRONICS ----------
@@ -81,6 +85,7 @@ Relevant Coursework: Electronics I \& II, Semiconductor Devices, Signals \& Syst
 % ---------- PROJECTS ----------
 \section*{Projects}
 \textbf{MaterialCenter AI Chatbot:} FastMCP-based MCP server with three-tier intent routing (exact match, rapidfuzz fuzzy matching, Claude/OpenAI fallback); full JSON-RPC 2.0 stdio implementation.\\[0pt]
+\textbf{Teams Automation Bot (metrx\_bot):} C++ Microsoft Teams outgoing webhook bot built in MSYS2 UCRT64, integrated with the mc-metrics-mcp server to surface MaterialCenter metrics directly in Teams.\\[0pt]
 \textbf{Materials Data Pipeline Modernization:} Refactored legacy LIMS-to-MaterialCenter synchronization script into a modular, tested, production-grade Python system with structured logging and configuration management.\\[0pt]
 \textbf{Property Metrics Analysis System:} Automated reporting tool measuring property population coverage across ~3,310 materials using XML parsing and export utilities, with Role-Based Access Control(RBAC)\\[0pt]
 \textbf{Automated CAGE Code Lookup Tool:} Selenium-based web automation targeting the DLA procurement database to streamline supplier verification.
