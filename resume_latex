@@ -1,199 +1,90 @@
-%% Modern Clean Resume - Jefferey Stephens
-\documentclass[10pt, letterpaper]{article}
-
-%% ─── Packages ────────────────────────────────────────────────────────────────
-\usepackage[T1]{fontenc}
-\usepackage[utf8]{inputenc}
-\usepackage{lmodern}
-\usepackage[margin=0.65in, top=0.6in, bottom=0.6in]{geometry}
-\usepackage{xcolor}
+\documentclass[10pt,letterpaper]{article}
+\usepackage[margin=0.55in,top=0.35in,bottom=0.35in]{geometry}
 \usepackage{titlesec}
 \usepackage{enumitem}
 \usepackage{hyperref}
-\usepackage{fontawesome5}
-\usepackage{multicol}
-\usepackage{array}
+\usepackage{xcolor}
 \usepackage{tabularx}
-\usepackage{booktabs}
-\usepackage{parskip}
-\usepackage{microtype}
-
-%% ─── Colors ──────────────────────────────────────────────────────────────────
-\definecolor{accent}{HTML}{2B6CB0}       % Steel blue
-\definecolor{darktext}{HTML}{1A202C}
-\definecolor{lighttext}{HTML}{4A5568}
-\definecolor{rulecolor}{HTML}{BEE3F8}
-\definecolor{tagebg}{HTML}{EBF8FF}
-
-%% ─── Hyperref ────────────────────────────────────────────────────────────────
-\hypersetup{
-  colorlinks=true,
-  urlcolor=accent,
-  linkcolor=accent,
-  hidelinks
-}
-
-%% ─── Section Formatting ──────────────────────────────────────────────────────
-\titleformat{\section}
-  {\color{accent}\large\bfseries\uppercase}
-  {}{0em}{}
-  [\vspace{-4pt}{\color[HTML]{BEE3F8}\rule{\linewidth}{1.2pt}}\vspace{2pt}]
-
-\titlespacing{\section}{0pt}{10pt}{4pt}
-
-%% ─── No page numbers ─────────────────────────────────────────────────────────
+\usepackage[T1]{fontenc}
+\definecolor{accent}{HTML}{1A3C6E}
 \pagestyle{empty}
-
-%% ─── Custom Commands ─────────────────────────────────────────────────────────
-
-% Job entry: \job{Title}{Company}{Location}{Date}
-\newcommand{\job}[4]{%
-  \noindent
-  \textbf{\color{darktext}#1} \hfill {\small\color{lighttext}#3}\\
-  {\color{accent}#2} \hfill {\small\color{lighttext}#4}%
-  \vspace{2pt}
+\setlength{\parindent}{0pt}
+\titleformat{\section}{\large\bfseries\color{accent}}{}{0em}{}[\vspace{-4pt}\titlerule\vspace{2pt}]
+\titlespacing{\section}{0pt}{2pt}{0pt}
+\newcommand{\role}[3]{%
+  \textbf{#1} \hfill \textit{#3}\\
+  \textit{#2}\vspace{0pt}
 }
-
-% Education entry
-\newcommand{\edu}[4]{%
-  \noindent
-  \textbf{\color{darktext}#1} \hfill {\small\color{lighttext}#4}\\
-  {\color{accent}#2} $\cdot$ {\small\color{lighttext}#3}%
-}
-
-% Project entry
-\newcommand{\project}[2]{%
-  \noindent\textbf{\color{darktext}#1} --- {\small\color{lighttext}#2}%
-}
-
-% Skill tag (inline)
-\newcommand{\tag}[1]{%
-  \colorbox{tagebg}{\small\color{accent} #1}%
-}
-
-% Bullet list settings
-\setlist[itemize]{
-  leftmargin=1.2em,
-  itemsep=1pt,
-  topsep=2pt,
-  parsep=0pt,
-  label={\small\color{accent}$\bullet$}
-}
-
-%% ─── Document ────────────────────────────────────────────────────────────────
+\setlist[itemize]{leftmargin=14pt, itemsep=0pt, topsep=1pt, parsep=0pt}
+\setlength{\parskip}{0pt}
+\hypersetup{colorlinks=true, urlcolor=accent, linkcolor=accent}
 \begin{document}
-
-%% ─── Header ──────────────────────────────────────────────────────────────────
+% ---------- HEADER ----------
 \begin{center}
-  {\Huge\bfseries\color{darktext} Jefferey Stephens}\\[4pt]
-  {\color{lighttext}\small
-    \faMapMarker*\enspace Fort Worth, TX\quad
-    \faEnvelope\enspace \href{mailto:your.email@example.com}{your.email@example.com}\quad
-    \faPhone\enspace (817) 000-0000\quad
-    \faLinkedin\enspace \href{https://linkedin.com/in/yourprofile}{linkedin.com/in/yourprofile}\quad
-    \faGithub\enspace \href{https://github.com/yourusername}{github.com/yourusername}
-  }
+  {\LARGE \bfseries Jefferey M. Stephens}\\[2pt]
+  \small Computer Engineer $\bullet$ Python Automation $\bullet$ AI\\[0pt]
+  \small Joshua, TX 76058 \ $|$ \ (682) 420-3785 \ $|$ \href{mailto:jefferey.stephens@gmail.com}{jefferey.stephens@gmail.com} \ $|$ \ \href{https://www.linkedin.com/in/jefferey-stephens-9a2359b3/}{linkedin.com/in/jefferey-stephens-9a2359b3}
 \end{center}
+\vspace{-12pt}
+% ---------- SUMMARY ----------
+\section*{Summary}
+Computer Engineer with 4+ years of software engineering experience developing Python automation, REST API integrations, and production data pipelines within the aerospace and defense industry. Experienced building AI-assisted engineering tools, Linux-based software, and Git/GitLab CI/CD workflows in regulated engineering environments. Strong foundation in embedded systems, digital design, and bare-metal C development through academic and independent projects.
+\vspace{2pt}
+\newline - Seeking opportunities in embedded, software, firmware, data, or systems engineering.
 
-\vspace{4pt}
 
-%% ─── Summary ─────────────────────────────────────────────────────────────────
-\section{Summary}
 
-Automation Engineer with hands-on experience building enterprise-grade Python solutions for Laboratory Information Management Systems (LIMS) and MaterialCenter integration at Lockheed Martin. Proven track record of eliminating manual data processing overhead through modular system design, web automation, XML generation, and database synchronization. Equally comfortable navigating complex corporate IT infrastructure and translating engineering requirements into reliable, maintainable software.
-
-%% ─── Work Experience ─────────────────────────────────────────────────────────
-\section{Work Experience}
-
-\job{Automation Engineer}{Lockheed Martin}{Fort Worth, TX}{2022 -- Present}
+% ---------- EXPERIENCE ----------
+\section*{Experience}
+\role{Automation Engineer (Engineering Aide Sr.)}{Lockheed Martin Space}{April 2022 -- Present}
 \begin{itemize}
-  \item Designed and delivered a LIMS-to-MaterialCenter integration system in Python, refactoring a 580-line procedural codebase into a modular, production-ready architecture with full error handling and structured logging.
-  \item Built XML generation pipelines that process materials testing data from Excel files and produce validated XML for direct MaterialCenter import, eliminating manual data entry and reducing import errors.
-  \item Developed a CAGE code lookup automation tool using Selenium to scrape Defense Logistics Agency data, replacing hours of manual research per week with a fully automated workflow.
-  \item Created ODBC-connected database synchronization utilities that reconcile LIMS records with MaterialCenter, flagging duplicates and ensuring cross-system data consistency.
-  \item Documented Git workflow procedures and Nexus PyPI integration best practices adopted by team members; navigated SSL certificate and corporate proxy challenges to establish a working CI/CD pipeline.
-  \item Engineered job commodity categorization scripts that classify and route incoming data records, supporting downstream test reporting workflows.
+  \item Developed Python automation tooling and REST API integrations for MaterialCenter (MC), LM's materials data management platform, using the internal elmmcpy (EL) library.
+  \item Tested and deployed the elmmcpy (EL) library to lower engineering discrepancies through automated, standardized validation of material data across MC workflows.
+  \item Built a FastMCP-based MCP server with three-tier intent routing (exact match, fuzzy matching via rapidfuzz, LLM fallback) for an AI chatbot.
+  \item Managed SSL/TLS certificate configuration and corporate proxy environments; administered internal GitLab repositories for version control and release management.
+  \item Lowered time spent by engineering on part requirements through process automation.
+  \item Collaborated with materials engineers, lab technicians, and IT infrastructure teams to define requirements and deliver production automation systems.
+  \item Decreased time spent manually looking up metrics through Excel spreadsheets and engineering requests by automating a live query, reducing total time spent per task from ~10 hours to seconds.
 \end{itemize}
-
-\vspace{6pt}
-
-\job{Manufacturing Technician}{Lockheed Martin}{Arlington, TX}{May 2019 -- 2022}
-\begin{itemize}
-  \item Manufactured complex composite structures and precision tooling, maintaining tolerances of +/-- 0.003 inches.
-  \item Streamlined teardown and inspection processes, reducing total part processing time.
-  \item Performed aircraft maintenance and repair operations in compliance with engineering specifications.
-\end{itemize}
-
-%% ─── Education ───────────────────────────────────────────────────────────────
-\section{Education}
-
-\edu{Bachelor of Science, Computer Engineering}{University of Texas at Arlington}{Arlington, TX}{Expected 20XX}
-
-\vspace{6pt}
-
-\edu{Associate of Science, Electrical Engineering}{Tarrant County College}{Fort Worth, TX}{20XX}
-
-%% ─── Skills ──────────────────────────────────────────────────────────────────
-\section{Skills}
-
-\begin{tabularx}{\linewidth}{@{} l X @{}}
-\textbf{Languages}      & Python, SQL, Bash, HTML/CSS \\[2pt]
-\textbf{Libraries / Frameworks} & Selenium, tkinter, pandas, openpyxl, lxml, Django, pytest \\[2pt]
-\textbf{Data \& Integration}    & XML, ODBC, LIMS, MaterialCenter (TIBCO ELM), Excel automation \\[2pt]
-\textbf{DevOps / Tooling}       & Git, GitLab, Nexus PyPI, VS Code, PyCharm \\[2pt]
-\textbf{Concepts}               & OOP, modular architecture, data transformation pipelines, REST APIs, web scraping \\
+\vspace{0pt}
+\role{Aviation Technician}{Aviation Repair Resources}{March 2019 -- April 2022}
+% ---------- EDUCATION ----------
+\section*{Education}
+\textbf{B.S., Computer Engineering} \hfill \textit{2025}\\
+\textit{The University of Texas at Arlington}\\
+Relevant Coursework: Electronics I \& II, Semiconductor Devices, Signals \& Systems, Digital Logic, VLSI / Digital Integrated Circuits, Hardware Description Languages (VHDL/Verilog), Embedded Systems Design, C++
+% ---------- SKILLS ----------
+\section*{Skills}
+\begin{tabularx}{\linewidth}{@{}l X@{}}
+\textbf{Programming} & Python, C, SQL, XML, VBA, AI, JSON, Bash, PowerShell, YAML, HTML \\[0pt]
+\textbf{Embedded \& Systems} & Linux, Git, GitLab, CI/CD, Docker, LIMS \\[0pt]
+\textbf{Software Development} & REST APIs, Object-Oriented Programming, Software Testing, Agile Development \\[0pt]
+\textbf{Electrical \& Hardware} & Circuit analysis, VHDL/Verilog, FPGA design (Quartus/Vivado), embedded C (ARM Cortex-M4), signal measurement (NI myDAQ), oscilloscope/DMM use \\[0pt]
+\textbf{Data \& APIs} & REST APIs, pyodbc/ODBC, Pandas, NumPy, Selenium \\[0pt]
+\textbf{Concepts} & Process Automation, Data Pipeline Architecture, AI/MCP Systems, Agile \\
 \end{tabularx}
-
-%% ─── Projects ────────────────────────────────────────────────────────────────
-\section{Projects}
-
-\project{LIMS--MaterialCenter Synchronization System}{Python, ODBC, XML, elmmcpy}
+% ---------- HARDWARE & ELECTRONICS ----------
+\section*{Relevant Hardware \& Electronics Experience}
 \begin{itemize}
-  \item Full-stack integration platform orchestrating data extraction from LIMS, transformation, XML generation, and import into MaterialCenter; supports batch and real-time modes.
-  \item Modular package structure (15+ Python modules) with configuration management, structured JSON logging, and a dry-run mode for safe testing against production systems.
+  \item Used NI myDAQ for analog/digital signal acquisition and measurement across coursework and independent electronics projects, including oscilloscope, DMM, and function-generator use for circuit validation and debugging.
+  \item Developed bare-metal C firmware for the TI TM4C123 (ARM Cortex-M4F), configuring GPIO, ADC, UART, and timer/PWM peripherals -- hands-on register-level hardware interfacing.
+  \item Built digital logic and processor design projects in Verilog/SystemVerilog on Xilinx FPGA hardware, including combinational logic circuits and a multi-lab RISC-V processor build with a full memory interface (address decoding, byte-enable read/write paths).
 \end{itemize}
-
-\vspace{4pt}
-
-\project{CAGE Code Lookup Automation}{Python, Selenium}
+% ---------- EMBEDDED SYSTEMS ----------
+\section*{Embedded Systems}
 \begin{itemize}
-  \item Automated lookup of CAGE codes from the Defense Logistics Agency website for vendor contact research in the space industry supply chain, eliminating hours of weekly manual research.
+  \item Developing embedded software applications in C targeting ARM-based microcontrollers.
+  \item Implementing and testing low-level peripheral interfaces including GPIO, UART, SPI, I\textsuperscript{2}C, timers, and interrupts.
+  \item Applying software engineering best practices including Git workflows, debugging, modular design, and version control.
+  \item Building hands-on experience with hardware/software integration, embedded debugging, and real-time system concepts.
 \end{itemize}
-
-\vspace{4pt}
-
-\project{Compression Test Data XML Generator}{Python, lxml, openpyxl}
-\begin{itemize}
-  \item Parses materials testing data from LIMS-exported Excel files and generates MaterialCenter-compliant XML, enabling direct import of compression test records without manual entry.
-\end{itemize}
-
-\vspace{4pt}
-
-\project{Treadmill Workout Tracker}{Python, tkinter, matplotlib}
-\begin{itemize}
-  \item Desktop GUI application for logging workouts with route visualization, elevation plotting, and historical progress tracking.
-\end{itemize}
-
-%% ─── Certifications ──────────────────────────────────────────────────────────
-\section{Certifications}
-
-\begin{itemize}
-  \item \textbf{Databricks Platform Fundamentals} \hfill {\small\color{lighttext}20XX}
-  \item \textbf{[Add certifications here -- e.g., AWS, CompTIA, etc.]} \hfill {\small\color{lighttext}20XX}
-\end{itemize}
-
-%% ─── TODO Items ──────────────────────────────────────────────────────────────
-\section{TODO / Items to Complete Before Submitting}
-
-{\color{lighttext}\small
-\begin{itemize}
-  \item \textbf{Contact info:} Fill in real email, phone number, LinkedIn URL, and GitHub handle in the header.
-  \item \textbf{Education dates:} Add your actual graduation years for both UTA and TCC.
-  \item \textbf{Certifications:} Add any real certifications (Databricks, AWS, CompTIA, etc.) with years.
-  \item \textbf{Metrics:} Where possible, add quantitative impact (e.g., ``reduced processing time by 40\%'', ``automated X records/week'').
-  \item \textbf{Job dates:} Confirm exact start dates for both Lockheed roles.
-  \item \textbf{Remove this TODO section} before sending to employers.
-\end{itemize}
-}
-
+% ---------- PROJECTS ----------
+\section*{Projects}
+\textbf{MaterialCenter AI Chatbot:} FastMCP-based MCP server with three-tier intent routing (exact match, rapidfuzz fuzzy matching, Claude/OpenAI fallback); full JSON-RPC 2.0 stdio implementation.\\[0pt]
+\textbf{Materials Data Pipeline Modernization:} Refactored legacy LIMS-to-MaterialCenter synchronization script into a modular, tested, production-grade Python system with structured logging and configuration management.\\[0pt]
+\textbf{Property Metrics Analysis System:} Automated reporting tool measuring property population coverage across ~3,310 materials using XML parsing and export utilities, with Role-Based Access Control(RBAC)\\[0pt]
+\textbf{Automated CAGE Code Lookup Tool:} Selenium-based web automation targeting the DLA procurement database to streamline supplier verification.
+% ---------- CERTIFICATIONS ----------
+\section*{Certifications}
+Lab Safety Training --- UTA
 \end{document}
